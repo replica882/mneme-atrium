@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>记忆花园</title>
+    <link>https://github.com/replica882/mneme-atrium</link>
+    <description>记忆花园 macOS 版更新（Sparkle appcast，由 generate_appcast 生成）</description>
+    <language>zh-CN</language>
+  </channel>
+</rss>
